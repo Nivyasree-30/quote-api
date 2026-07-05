@@ -10,6 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/quotes")
+//@CrossOrigin(origins = "*")
 @Valid
 public class QuoteController {
     private final QuoteService quoteService;
