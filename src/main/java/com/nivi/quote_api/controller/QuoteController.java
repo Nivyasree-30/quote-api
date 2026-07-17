@@ -5,8 +5,9 @@ import com.nivi.quote_api.entity.Quote;
 import com.nivi.quote_api.service.QuoteService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.List;
+
+@CrossOrigin(origins = "https://nivyasree-30.github.io")
 
 @RestController
 @RequestMapping("/api/quotes")
